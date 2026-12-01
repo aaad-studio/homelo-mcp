@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>HOMELO</title>
+  <rect width="512" height="512" rx="112" fill="#111111"/>
+  <!-- A lower-case "h" whose shoulder is a roof: the wordmark's first letter as a home. -->
+  <path d="M150 112h56v120l50-40 106 84v144h-56V304l-50-40-50 40v112h-56z" fill="#ffffff"/>
+</svg>

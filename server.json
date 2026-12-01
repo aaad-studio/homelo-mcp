@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.homelo/homelo",
+  "title": "HOMELO",
+  "description": "Search flatshare rooms and apartments across Europe and manage your HOMELO account.",
+  "version": "1.0.0",
+  "websiteUrl": "https://homelo.app/en/ai-agents",
+  "repository": {
+    "url": "https://github.com/aaad-studio/homelo-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/aaad-studio/homelo-mcp/main/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/aaad-studio/homelo-mcp/main/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://homelo.app/api/mcp"
+    }
+  ]
+}
