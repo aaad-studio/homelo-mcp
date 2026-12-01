@@ -47,6 +47,10 @@ Then run `/mcp` in Claude Code and pick `homelo` to sign in.
 2. Create a new connector with the URL `https://homelo.app/api/mcp` and authentication **OAuth**.
 3. Sign in to HOMELO and approve.
 
+### Cursor and Grok Bot
+
+This repository is also the plugin bundle for the Cursor Marketplace (and the Grok marketplace form, which can list the same plugin for Grok Bot and Cursor). It contains `.cursor-plugin/plugin.json`, `plugin.json` and `mcp.json`. The MCP endpoint is `https://homelo.app/api/mcp` (Streamable HTTP, OAuth). Until the plugin is listed, add that URL as a custom MCP server, then sign in with a HOMELO account.
+
 ### Other MCP clients
 
 Any client that supports remote MCP servers over Streamable HTTP with OAuth works. Add `https://homelo.app/api/mcp` as the server URL; the client discovers the sign-in itself (protected-resource metadata per the MCP authorization spec).
@@ -84,13 +88,13 @@ Every tool carries MCP hints (read-only, destructive, idempotent) so your client
 
 ## Legal
 
-- [Terms of Service (AGB)](https://homelo.app/de/agb)
-- [Privacy Policy (Datenschutzerklärung)](https://homelo.app/de/datenschutz)
-- [Legal notice (Impressum)](https://homelo.app/de/impressum)
+- [Terms of Service (AGB)](https://homelo.app/en/agb) ([DE](https://homelo.app/de/agb))
+- [Privacy Policy](https://homelo.app/en/datenschutz) ([DE](https://homelo.app/de/datenschutz))
+- [Legal notice (Impressum)](https://homelo.app/en/impressum) ([DE](https://homelo.app/de/impressum))
 
 ## Support
 
-Questions or problems: [homelo.app/de/kontakt](https://homelo.app/de/kontakt)
+Questions or problems: [support@homelo.app](mailto:support@homelo.app), or [homelo.app/de/kontakt](https://homelo.app/de/kontakt)
 
 ---
 
