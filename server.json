@@ -3,7 +3,7 @@
   "name": "app.homelo/homelo",
   "title": "HOMELO",
   "description": "Search flatshare rooms and apartments across Europe and manage your HOMELO account.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://homelo.app/en/ai-agents",
   "repository": {
     "url": "https://github.com/aaad-studio/homelo-mcp",
