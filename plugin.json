@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "homelo",
-  "version": "1.0.1",
-  "description": "Search flatshare rooms and apartments in Europe on HOMELO and, if you allow it, manage listings, viewings and messages.",
+  "version": "1.0.2",
+  "description": "Search flatshare rooms and apartments in Europe on Homelo and, if you allow it, manage listings, viewings and messages.",
   "author": {
     "name": "Studio 073X e.K.",
     "email": "support@homelo.app",

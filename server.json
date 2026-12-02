@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.homelo/homelo",
-  "title": "HOMELO",
-  "description": "Search flatshare rooms and apartments across Europe and manage your HOMELO account.",
-  "version": "1.0.1",
+  "title": "Homelo",
+  "description": "Search flatshare rooms and apartments across Europe and manage your Homelo account.",
+  "version": "1.0.2",
   "websiteUrl": "https://homelo.app/en/ai-agents",
   "repository": {
     "url": "https://github.com/aaad-studio/homelo-mcp",

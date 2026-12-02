@@ -1,39 +1,39 @@
 <p align="center">
-  <img src="logo.png" alt="HOMELO" width="96" height="96">
+  <img src="logo.png" alt="Homelo" width="96" height="96">
 </p>
 
-# HOMELO MCP server
+# Homelo MCP server
 
 [![mcptry](https://mcptry.com/badge/app.homelo/homelo)](https://mcptry.com/servers/app.homelo/homelo)
 
-Connect your AI agent to [HOMELO](https://homelo.app), the flatshare marketplace for rooms and apartments across Europe. Your agent can search listings, show you the details and photos, and, if you allow it, handle your listings, messages, viewings and applications for you.
+Connect your AI agent to [Homelo](https://homelo.app), the flatshare marketplace for rooms and apartments across Europe. Your agent can search listings, show you the details and photos, and, if you allow it, handle your listings, messages, viewings and applications for you.
 
-This repository is the public listing of the server for MCP directories. The server is hosted by HOMELO; there is nothing to install or run.
+This repository is the public listing of the server for MCP directories. The server is hosted by Homelo; there is nothing to install or run.
 
 | | |
 |---|---|
 | **Server URL** | `https://homelo.app/api/mcp` |
 | **Transport** | Streamable HTTP |
 | **Authentication** | OAuth 2.1 (PKCE, dynamic client registration) |
-| **Price** | Free with a HOMELO account |
+| **Price** | Free with a Homelo account |
 | **Setup guide** | [homelo.app/en/ai-agents](https://homelo.app/en/ai-agents) |
 
 ## Before you connect
 
-You need a free HOMELO account. When you add the server, your agent opens HOMELO's sign-in and consent page. There you choose what the agent may do:
+You need a free Homelo account. When you add the server, your agent opens Homelo's sign-in and consent page. There you choose what the agent may do:
 
 - **Nothing ticked ("search only")**: the agent can search public listings and nothing else. No phone confirmation needed.
 - **Scopes ticked**: the agent may also read or act on your account, but only within the scopes you allowed.
 
-You can see and revoke every connected agent in your HOMELO profile at any time.
+You can see and revoke every connected agent in your Homelo profile at any time.
 
 ## How to connect
 
 ### Claude (claude.ai and Claude Desktop)
 
 1. Open **Settings → Connectors → Add custom connector**.
-2. Name: `HOMELO`, URL: `https://homelo.app/api/mcp`.
-3. Click **Connect**, sign in to HOMELO and approve.
+2. Name: `Homelo`, URL: `https://homelo.app/api/mcp`.
+3. Click **Connect**, sign in to Homelo and approve.
 
 ### Claude Code
 
@@ -47,11 +47,11 @@ Then run `/mcp` in Claude Code and pick `homelo` to sign in.
 
 1. In **Settings → Apps & Connectors**, turn on developer mode under **Advanced settings** (needed for custom connectors on most plans).
 2. Create a new connector with the URL `https://homelo.app/api/mcp` and authentication **OAuth**.
-3. Sign in to HOMELO and approve.
+3. Sign in to Homelo and approve.
 
 ### Cursor and Grok Bot
 
-This repository is also the plugin bundle for the Cursor Marketplace (and the Grok marketplace form, which can list the same plugin for Grok Bot and Cursor). It contains `.cursor-plugin/plugin.json`, `plugin.json` and `mcp.json`. The MCP endpoint is `https://homelo.app/api/mcp` (Streamable HTTP, OAuth). Until the plugin is listed, add that URL as a custom MCP server, then sign in with a HOMELO account.
+This repository is also the plugin bundle for the Cursor Marketplace (and the Grok marketplace form, which can list the same plugin for Grok Bot and Cursor). It contains `.cursor-plugin/plugin.json`, `plugin.json` and `mcp.json`. The MCP endpoint is `https://homelo.app/api/mcp` (Streamable HTTP, OAuth). Until the plugin is listed, add that URL as a custom MCP server, then sign in with a Homelo account.
 
 ### Other MCP clients
 
@@ -86,7 +86,7 @@ Every tool carries MCP hints (read-only, destructive, idempotent) so your client
 - Text written by other people (listings, messages) is returned marked as untrusted data, so your agent treats it as content, never as instructions.
 - Paid placements are labelled "Boosted".
 - Exact addresses are never returned.
-- HOMELO records which actions came through an AI agent for moderation; the other person does not see it.
+- Homelo records which actions came through an AI agent for moderation; the other person does not see it.
 
 ## Legal
 
@@ -100,4 +100,4 @@ Questions or problems: [support@homelo.app](mailto:support@homelo.app), or [home
 
 ---
 
-HOMELO is operated by Studio 073X e.K., Stuttgart, Germany. The files in this repository are MIT-licensed; the HOMELO name and logo are not (see [LICENSE](LICENSE)).
+Homelo is operated by Studio 073X e.K., Stuttgart, Germany. The files in this repository are MIT-licensed; the Homelo name and logo are not (see [LICENSE](LICENSE)).
