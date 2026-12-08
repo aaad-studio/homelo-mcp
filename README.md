@@ -54,6 +54,24 @@ Then run `/mcp` in Claude Code and pick `homelo` to sign in.
 
 This repository is also the plugin bundle for the Cursor Marketplace (and the Grok marketplace form, which can list the same plugin for Grok Bot and Cursor). It contains `.cursor-plugin/plugin.json`, `plugin.json` and `mcp.json`. The MCP endpoint is `https://homelo.app/api/mcp` (Streamable HTTP, OAuth). Until the plugin is listed, add that URL as a custom MCP server, then sign in with a Homelo account.
 
+### Kiro
+
+This repository is a Kiro Power (Agent Plugins `plugin.json` + `mcp.json`). In Kiro: **Powers → Add Custom Power → Import power from GitHub**, then paste `https://github.com/aaad-studio/homelo-mcp`. Sign in with a Homelo account when prompted.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/aaad-studio/homelo-mcp
+```
+
+Then sign in with a Homelo account (OAuth). The extension points at `https://homelo.app/api/mcp`.
+
+### Hermes
+
+```bash
+hermes mcp add homelo --url https://homelo.app/api/mcp --auth oauth
+```
+
 ### Other MCP clients
 
 Any client that supports remote MCP servers over Streamable HTTP with OAuth works. Add `https://homelo.app/api/mcp` as the server URL; the client discovers the sign-in itself (protected-resource metadata per the MCP authorization spec).
@@ -97,7 +115,7 @@ Every tool carries MCP hints (read-only, destructive, idempotent) so your client
 
 ## Support
 
-Questions or problems: [support@homelo.app](mailto:support@homelo.app), or [homelo.app/de/kontakt](https://homelo.app/de/kontakt)
+Questions or problems: [hi@homelo.app](mailto:hi@homelo.app), or [homelo.app/de/kontakt](https://homelo.app/de/kontakt)
 
 ---
 

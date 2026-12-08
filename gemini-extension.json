@@ -1,0 +1,13 @@
+{
+  "name": "homelo",
+  "version": "1.0.3",
+  "description": "Search flatshare rooms and apartments across Europe on Homelo and, if you allow it, manage listings, viewings, messages and applications.",
+  "mcpServers": {
+    "homelo": {
+      "httpUrl": "https://homelo.app/api/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
