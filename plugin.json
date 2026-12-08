@@ -1,22 +1,25 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "homelo",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Search flatshare rooms and apartments in Europe on Homelo and, if you allow it, manage listings, viewings and messages.",
   "author": {
     "name": "Studio 073X e.K.",
-    "email": "support@homelo.app",
+    "email": "hi@homelo.app",
     "url": "https://homelo.app"
   },
   "homepage": "https://homelo.app/en/ai-agents",
   "repository": "https://github.com/aaad-studio/homelo-mcp",
   "license": "MIT",
   "keywords": [
+    "homelo",
     "real-estate",
     "housing",
     "flatshare",
     "wg",
     "apartments",
+    "rooms",
+    "listings",
     "germany",
     "europe",
     "mcp"
