@@ -5,6 +5,7 @@
 # Homelo MCP server
 
 [![mcptry](https://mcptry.com/badge/app.homelo/homelo)](https://mcptry.com/servers/app.homelo/homelo)
+[![Homelo MCP connector](https://glama.ai/mcp/connectors/app.homelo/homelo/badges/score.svg)](https://glama.ai/mcp/connectors/app.homelo/homelo)
 
 Connect your AI agent to [Homelo](https://homelo.app), the flatshare marketplace for rooms and apartments across Europe. Your agent can search listings, show you the details and photos, and, if you allow it, handle your listings, messages, viewings and applications for you.
 
