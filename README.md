@@ -4,6 +4,8 @@
 
 # Homelo MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aaad-studio-homelo-mcp-aa1dd8e4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aaad-studio-homelo-mcp-aa1dd8e4)
+
 [![mcptry](https://mcptry.com/badge/app.homelo/homelo)](https://mcptry.com/servers/app.homelo/homelo)
 [![Homelo MCP connector](https://glama.ai/mcp/connectors/app.homelo/homelo/badges/score.svg)](https://glama.ai/mcp/connectors/app.homelo/homelo)
 
